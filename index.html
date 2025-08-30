@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gentle Hands Spa - Your Sanctuary of Peace & Wellness|Kigali Rwanda</title>
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Gentle Hands Spa">
+    <meta name="theme-color" content="#6B73FF">
+     <link rel="canonical" href="https://www.gentlehandsspa.com">
+      <meta name="keywords" content="spa, massage therapy, facials, wellness, relaxation, aromatherapy, hot stone massage, deep tissue, [your city] spa">
+    <meta name="description" content="Experience ultimate relaxation at Gentle Hands Spa. Professional massage therapy, rejuvenating facials, and wellness treatments in [Your City]. Book today!">
+    
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.js"></script>
+
+    <style>
+        /* Spa Design System - Based on your CSS tokens */
+        :root {
+            --spa-sage: hsl(120, 25%, 35%);
+            --spa-sage-light: hsl(120, 20%, 50%);
+            --spa-earth: hsl(30, 25%, 70%);
+            --spa-earth-light: hsl(30, 30%, 85%);
+            --spa-cream: hsl(45, 40%, 92%);
+            --spa-gold: hsl(45, 60%, 75%);
+            --spa-background: hsl(30, 20%, 98%);
+            --spa-foreground: hsl(30, 10%, 20%);
+            --spa-muted: hsl(30, 8%, 45%);
+
+            --gradient-hero: linear-gradient(135deg, var(--spa-sage), var(--spa-earth));
+            --gradient-card: linear-gradient(180deg, var(--spa-cream), var(--spa-earth-light));
+            --shadow-soft: 0 4px 20px -2px hsla(120, 25%, 35%, 0.1);
+            --shadow-elegant: 0 10px 40px -10px hsla(120, 25%, 35%, 0.2);
+            --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--spa-foreground);
+            background-color: var(--spa-background);
+            line-height: 1.6;
+        }
+
+        /* Spa Utility Classes */
+        .spa-transition {
+            transition: var(--transition-smooth);
+        }
+
+        .spa-shadow-soft {
+            box-shadow: var(--shadow-soft);
+        }
+
+        .spa-shadow-elegant {
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .spa-gradient-hero {
+            background: var(--gradient-hero);
+        }
+
+        .spa-gradient-card {
+            background: var(--gradient-card);
+        }
+
+        /* Animations */
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .spa-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .spa-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .spa-slide-up {
+            animation: slideUp 0.6s ease-out forwards;
+        }
+
+        /* Header Styles */
+        .spa-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(120, 25%, 35%, 0.1);
+            transition: var(--transition-smooth);
+        }
+
+        .spa-logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--spa-sage);
+            transition: var(--transition-smooth);
+            text-decoration: none;
+        }
+
+        .spa-logo:hover {
+            color: var(--spa-sage);
+            transform: scale(1.05);
+        }
+
+        .spa-nav-link {
+            color: var(--spa-foreground);
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            padding: 0.5rem 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .spa-nav-link::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--spa-sage);
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.3s ease-out;
+        }
+
+        .spa-nav-link:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+
+        .spa-nav-link:hover {
+            color: var(--spa-sage);
+        }
+
+        /* Button Styles */
+        .btn-spa {
+            background: var(--spa-sage);
+            border: 2px solid var(--spa-sage);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-spa:hover {
+            background: var(--spa-sage-light);
+            border-color: var(--spa-sage-light);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .btn-spa-gold {
+            background: var(--spa-gold);
+            border: 2px solid var(--spa-gold);
+            color: var(--spa-foreground);
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-spa-gold:hover {
+            background: transparent;
+            color: var(--spa-gold);
+            transform: translateY(-2px);
+        }
+
+        .btn-spa-outline {
+            background: transparent;
+            border: 2px solid var(--spa-sage);
+            color: var(--spa-sage);
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-spa-outline:hover {
+            background: var(--spa-sage);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover;
+        }
+
+        .floating-element {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.3;
+        }
+
+        .floating-1 {
+            top: 5rem;
+            left: 2rem;
+            width: 5rem;
+            height: 5rem;
+            background: var(--spa-gold);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-2 {
+            top: 10rem;
+            right: 5rem;
+            width: 4rem;
+            height: 4rem;
+            background: var(--spa-sage);
+            animation: float 6s ease-in-out infinite 2s;
+        }
+
+        .floating-3 {
+            bottom: 10rem;
+            left: 5rem;
+            width: 3rem;
+            height: 3rem;
+            background: var(--spa-cream);
+            animation: float 6s ease-in-out infinite 4s;
+        }
+
+        /* Service Cards */
+        .service-card {
+            background: var(--gradient-card);
+            border: none;
+            border-radius: 1rem;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .service-card img {
+            height: 200px;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .service-icon {
+            width: 3rem;
+            height: 3rem;
+            background: var(--spa-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+        }
+
+        .feature-badge {
+            background: var(--spa-earth-light);
+            color: var(--spa-foreground);
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.875rem;
+            margin: 0.25rem;
+            display: inline-block;
+        }
+
+        /* About Section */
+        .about-section {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 5rem 0;
+        }
+
+        .value-card {
+            background: var(--gradient-card);
+            border: none;
+            border-radius: 1rem;
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition-smooth);
+            box-shadow: var(--shadow-soft);
+            height: 100%;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .value-icon {
+            width: 3rem;
+            height: 3rem;
+            background: var(--spa-sage);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin: 0 auto 1rem;
+        }
+
+        /* Contact Section */
+        .contact-card {
+            background: var(--gradient-card);
+            border: none;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .contact-info-card {
+            background: var(--gradient-card);
+            border: none;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            transition: var(--transition-smooth);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .contact-info-card:hover {
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .contact-icon {
+            width: 3rem;
+            height: 3rem;
+            background: var(--spa-sage);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        /* Footer */
+        .spa-footer {
+            background: var(--spa-sage);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .social-icon {
+            width: 2.5rem;
+            height: 2.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            margin-right: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .social-icon:hover {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        /* Form Styles */
+        .form-control:focus {
+            border-color: var(--spa-sage);
+            box-shadow: 0 0 0 0.2rem rgba(120, 25%, 35%, 0.25);
+        }
+
+        .form-select:focus {
+            border-color: var(--spa-sage);
+            box-shadow: 0 0 0 0.2rem rgba(120, 25%, 35%, 0.25);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+
+            .floating-element {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg fixed-top spa-header">
+        <div class="container">
+            <a class="spa-logo" href="#home">Gentle Hands Spa</a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="spa-nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="spa-nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="spa-nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="spa-nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-none d-lg-flex align-items-center">
+                    <div class="me-3 text-muted small">
+                        <i data-lucide="phone" class="me-1" style="width: 16px; height: 16px;"></i>
+                        <a href="tel:+250780041003" style="color: inherit; text-decoration: none;">
+                            (+250) 780 041 003
+                        </a> |
+                        <a href="tel:+250783802990" style="color: inherit; text-decoration: none;">
+                            (250) 798 651 512
+                        </a>
+                    </div>
+
+
+                    <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for"
+                        target="_blank">
+                        <button class="btn btn-spa btn-sm">Book Now</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="floating-element floating-1"></div>
+        <div class="floating-element floating-2"></div>
+        <div class="floating-element floating-3"></div>
+
+        <div class="container text-center text-white">
+            <div class="spa-fade-in">
+                <div class="d-flex align-items-center justify-content-center mb-4">
+                    <i data-lucide="sparkles" class="me-2" style="color: var(--spa-gold);"></i>
+                    <span style="color: var(--spa-gold); font-weight: 500; letter-spacing: 0.1em;">Massage Therapy &
+                        Saunna</span>
+                </div>
+
+                <h1 class="display-1 fw-bold mb-4">
+                    Find Your Inner<br>
+                    <span style="color: var(--spa-gold);">Serenity</span>
+                </h1>
+
+                <p class="lead mb-5 mx-auto" style="max-width: 600px; color: rgba(255,255,255,0.9);">
+                    Escape the everyday and immerse yourself in a world of tranquility,
+                    rejuvenation, and holistic wellness.
+                </p>
+
+                <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center align-items-center mb-5">
+                    <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20a%20for"
+                        target="_blank">
+                        <button class="btn btn-spa-gold btn-lg">
+                            Book Your Experience
+                            <i data-lucide="arrow-right" class="ms-2" style="width: 20px; height: 20px;"></i>
+                        </button>
+                    </a>
+                    <a href="#services"><button class="btn btn-spa-outline btn-lg">View Services</button></a>
+                </div>
+            </div>
+
+            <div class="row text-center spa-slide-up mt-5">
+                <div class="col-4">
+                    <div class="h2 fw-bold mb-2" style="color: var(--spa-gold);">5+</div>
+                    <div style="color: rgba(255,255,255,0.8);">Years Experience</div>
+                </div>
+                <div class="col-4">
+                    <div class="h2 fw-bold mb-2" style="color: var(--spa-gold);">500+</div>
+                    <div style="color: rgba(255,255,255,0.8);">Happy Clients</div>
+                </div>
+                <div class="col-4">
+                    <div class="h2 fw-bold mb-2" style="color: var(--spa-gold);">100+</div>
+                    <div style="color: rgba(255,255,255,0.8);">Treatments</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="d-flex align-items-center justify-content-center mb-3">
+                    <i data-lucide="star" class="me-2" style="color: var(--spa-gold);"></i>
+                    <span style="color: var(--spa-sage); font-weight: 500; letter-spacing: 0.1em;">OUR SERVICES</span>
+                </div>
+                <h2 class="display-4 fw-bold mb-4">
+                    Treatments for Your<br>
+                    <span style="color: var(--spa-sage);">Wellbeing</span>
+                </h2>
+                <p class="lead mx-auto" style="max-width: 600px; color: var(--spa-muted);">
+                    Discover our comprehensive range of wellness treatments designed to restore
+                    balance and enhance your natural beauty.
+                </p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="ref.jpg" class="card-img-top" alt="Body Wellness">
+                            <div class="service-icon">
+                                <i data-lucide="heart"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Reflexology</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 15000</span>
+                            </div>
+                            <p class="card-text text-muted">Reflexology is a therapeutic foot massage performed by
+                                trained specialists for medical purposes.</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Promote Relaxation</span>
+                                <span class="feature-badge">Improve Well-Being</span>
+                                <span class="feature-badge">Improve Circulation</span>
+
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Reflexology%20Massage"
+                                target="_blank">
+                                <button class="btn btn-spa-outline w-100">
+                                    <i data-lucide="clock" class="me-2" style="width: 16px; height: 16px;"></i>
+                                    Book Appointment
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Massage Therapy -->
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                class="card-img-top" alt="Massage Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="waves"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Deep tissue massage</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 25000</span>
+                            </div>
+                            <p class="card-text text-muted">Rejuvenating massages using ancient techniques and natural
+                                oils</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+
+                                <span class="feature-badge">Deep Tissue</span>
+                                <span class="feature-badge">Pain Relief</span>
+                                <span class="feature-badge">Flexibility</span>
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Deep%20Tissue%20%20Massage"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facial Treatments -->
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="swiss.jpg" class="card-img-top" alt="Facial Treatments">
+                            <div class="service-icon">
+                                <i data-lucide="flower-2"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Relax Swiss Massage</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 20000</span>
+                            </div>
+                            <p class="card-text text-muted">Luxurious massage tailored to your unique needs</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Relaxation</span>
+                                <span class="feature-badge">Well-Being</span>
+                                <span class="feature-badge">Better Sleep</span>
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Relax%20Swiss%20Massage"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Body Wellness -->
+
+
+                <!-- Holistic Therapy -->
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="swed.jpg" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Swedish Massage</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 20000</span>
+                            </div>
+                            <p class="card-text text-muted">Mind, body and spirit wellness approaches</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Better Sleep</span>
+                                <span class="feature-badge">Flexibility</span>
+                                <span class="feature-badge">Well-Being</span>
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Swedish%20Massage"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="back.jpg" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Back Pain Treatment</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 40000</span>
+                            </div>
+                            <p class="card-text text-muted">Relieving tension and discomfort in the back muscles</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Spasms</span>
+                                <span class="feature-badge">Restore Posture</span>
+                                <span class="feature-badge">Flexibility</span>
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Back-pain%20Massage"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="scrub.png" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Body Scrub</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 20000</span>
+                            </div>
+                            <p class="card-text text-muted">Remove dead skin cells and stimulate circulation</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Deep Clense</span>
+                                <span class="feature-badge">Moisturization</span>
+                                <span class="feature-badge">Blood Circulation</span>
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Body-Scrub%20Massage"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="body.jpg" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Body Treatment Massage</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 20000</span>
+                            </div>
+                            <p class="card-text text-muted">Full-body therapy that combines massage techniques with skin
+                                treatments to relax muscles, improve circulation, and enhance skin health.</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Relieve Muscle Tension</span>
+                                <span class="feature-badge">Blood Circulation</span>
+                                <span class="feature-badge">Stress Relief</span>
+
+                            </div>
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Body-Treatment%20Massage"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="sauna.jpg" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Sauna Treatment(Private Session)</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 10000</span>
+                            </div>
+                            <p class="card-text text-muted">This treatment begins with a therapeutic sauna session that
+                                warms the body, opens pores, and stimulates circulation.</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Muscle Recovery</span>
+                                <span class="feature-badge">Enhanced Circulation</span>
+                                <span class="feature-badge">Deep Relaxation</span>
+                            </div>
+
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20Sauna%20Treatment"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="sauna.jpg" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Sauna Treatment(Shared Experience)</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 5000</span>
+                            </div>
+                            <p class="card-text text-muted">This treatment begins with a therapeutic sauna session that
+                                warms the body, opens pores, and stimulates circulation.</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+                                <span class="feature-badge">Muscle Recovery</span>
+                                <span class="feature-badge">Enhanced Circulation</span>
+                                <span class="feature-badge">Deep Relaxation</span>
+                            </div>
+
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20a%20shared-Sauna%20Treatment"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="steam.jpg" class="card-img-top" alt="Holistic Therapy">
+                            <div class="service-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                        </div>
+                        <div class="card-header border-0 pb-0">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold">Steam Treatment(Hydrotherapy)</h5>
+                                <span class="fw-semibold" style="color: var(--spa-sage);">From RWF 20000</span>
+                            </div>
+                            <p class="card-text text-muted">This treatment uses warm, moist heat to open pores, improve circulation, and promote deep relaxation.</p>
+                        </div>
+                        <div class="card-body pt-0">
+                            <div class="mb-3">
+    <span class="feature-badge">Skin Detox</span>
+    <span class="feature-badge">Muscle Relief</span>
+    <span class="feature-badge">Respiratory Support</span>
+</div>
+
+
+                            <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20for%20the%20steam%20Treatment"
+                                target="_blank" class="btn btn-spa-outline w-100"> <i data-lucide="clock" class="me-2"
+                                    style="width: 16px; height: 16px;"></i>
+                                Book Appointment</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="text-center spa-gradient-hero rounded p-5 text-white">
+                <h3 class="h2 fw-bold mb-4">Ready to Begin Your Journey?</h3>
+                <p class="lead mb-4 mx-auto" style="max-width: 500px; color: rgba(255,255,255,0.9);">
+                    Let our expert therapists guide you to a state of complete relaxation and renewal.
+                </p>
+                <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20schedule%20for"
+                    target="_blank" class="btn btn-spa-gold btn-lg">
+                    Schedule Consultation
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="d-flex align-items-center mb-4">
+                        <i data-lucide="leaf" class="me-2" style="color: var(--spa-sage);"></i>
+                        <span style="color: var(--spa-sage); font-weight: 500; letter-spacing: 0.1em;">ABOUT Gentle
+                            Hands SPA</span>
+                    </div>
+
+                    <h2 class="display-4 fw-bold mb-4">
+                        Your Sanctuary of<br>
+                        <span style="color: var(--spa-sage);">Peace & Wellness</span>
+                    </h2>
+
+                    <p class="lead mb-4" style="color: var(--spa-muted);">
+                        For over 5 years, Gentle Hands Spa has been a haven of tranquility, offering
+                        personalized wellness experiences that nurture your body, calm your mind,
+                        and rejuvenate your spirit.
+                    </p>
+
+                    <p class="mb-4" style="color: var(--spa-muted);">
+                        Located at Kicukiro Kumuhanda KK 338 Street 7, our sanctuary combines ancient wisdom
+                        with modern techniques, creating transformative experiences that leave
+                        you feeling renewed and balanced.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i data-lucide="check-circle" class="me-2"
+                                    style="color: var(--spa-sage); width: 16px; height: 16px;"></i>
+                                <span class="small">Certified organic spa products</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i data-lucide="check-circle" class="me-2"
+                                    style="color: var(--spa-sage); width: 16px; height: 16px;"></i>
+                                <span class="small">5+ years of excellence</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i data-lucide="check-circle" class="me-2"
+                                    style="color: var(--spa-sage); width: 16px; height: 16px;"></i>
+                                <span class="small">Award-winning therapists</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i data-lucide="check-circle" class="me-2"
+                                    style="color: var(--spa-sage); width: 16px; height: 16px;"></i>
+                                <span class="small">Sustainable practices</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i data-lucide="check-circle" class="me-2"
+                                    style="color: var(--spa-sage); width: 16px; height: 16px;"></i>
+                                <span class="small">5-star customer rating</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i data-lucide="check-circle" class="me-2"
+                                    style="color: var(--spa-sage); width: 16px; height: 16px;"></i>
+                                <span class="small">Personalized treatments</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20consult%20about"
+                        target="_blank" class="btn btn-spa btn-lg">Learn More About Us</a>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="position-relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            class="img-fluid rounded-3 spa-shadow-elegant" alt="Spa relaxation area">
+                        <div class="position-absolute spa-gradient-hero rounded-3 text-white text-center p-3"
+                            style="bottom: -1.5rem; left: -1.5rem; width: 6rem; height: 6rem; display: flex; flex-direction: column; justify-content: center;">
+                            <div class="h4 fw-bold mb-0">5+</div>
+                            <div style="font-size: 0.75rem;">Years</div>
+                        </div>
+                    </div>
+
+                    <!-- Values Grid -->
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="card value-card">
+                                <div class="value-icon">
+                                    <i data-lucide="heart"></i>
+                                </div>
+                                <h6 class="fw-semibold mb-2">Holistic Wellness</h6>
+                                <p class="small text-muted mb-0">We believe in treating the whole person - mind, body,
+                                    and spirit</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card value-card">
+                                <div class="value-icon">
+                                    <i data-lucide="leaf"></i>
+                                </div>
+                                <h6 class="fw-semibold mb-2">Natural Approach</h6>
+                                <p class="small text-muted mb-0">Using only the finest organic and sustainable products
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card value-card">
+                                <div class="value-icon">
+                                    <i data-lucide="users"></i>
+                                </div>
+                                <h6 class="fw-semibold mb-2">Expert Therapists</h6>
+                                <p class="small text-muted mb-0">Our certified professionals bring years of experience
+                                    and passion</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card value-card">
+                                <div class="value-icon">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <h6 class="fw-semibold mb-2">Award Winning</h6>
+                                <p class="small text-muted mb-0">Recognized for excellence in spa and wellness services
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 mb-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="d-flex align-items-center justify-content-center mb-3">
+                    <i data-lucide="message-circle" class="me-2" style="color: var(--spa-gold);"></i>
+                    <span style="color: var(--spa-sage); font-weight: 500; letter-spacing: 0.1em;">GET IN TOUCH</span>
+                </div>
+                <h2 class="display-4 fw-bold mb-4">
+                    Begin Your Wellness<br>
+                    <span style="color: var(--spa-sage);">Journey Today</span>
+                </h2>
+                <p class="lead mx-auto" style="max-width: 600px; color: var(--spa-muted);">
+                    Ready to experience the ultimate in relaxation? Contact us to schedule
+                    your personalized spa experience.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Contact Information -->
+                <div class="col-lg-6">
+                    <div class="mb-4">
+                        <div class="contact-info-card">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-semibold mb-2">Visit Us</h6>
+                                    <p class="small text-muted mb-1">Kicukiro Kumuhanda KK 338 St 7</p>
+                                    <p class="small text-muted mb-0">"Iruhande rwa NPD Cotarako"</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-semibold mb-2">Call Us</h6>
+                                    <p class="small text-muted mb-1">(250) 780 041 003</p>
+                                    <p class="small text-muted mb-0">(250) 798 651 512</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-semibold mb-2">Email Us</h6>
+                                    <p class="small text-muted mb-1">gentlehandssparw@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i data-lucide="clock"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-semibold mb-2">Hours</h6>
+                                    <p class="small text-muted mb-1">Mon-Fri: 8AM-10PM</p>
+                                    <p class="small text-muted mb-0">Sat-Sun: 9AM-10PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="d-grid gap-2">
+                        <a href="https://wa.me/250780041003?text=Hello,%20I%20would%20like%20to%20book%20a%20for"
+                            target="_blank" class="btn btn-spa btn-lg">
+                            <i data-lucide="calendar" class="me-2"></i>
+                            Book Online
+                        </a>
+                        <a href="tel:+250780041003" class="btn btn-spa-outline btn-lg">
+                            <i data-lucide="phone" class="me-2"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Google Map -->
+                <div class="col-lg-6">
+                    <div class="contact-info-card h-100 p-0">
+                        <div class="map-container overflow-hidden rounded-3" style="height: 100%; min-height: 400px;">
+
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15949.795531341253!2d30.10868828038269!3d-1.974718500236871!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca64a73985bf3%3A0x49ba8973d5f12ef1!2s7%20KK%20338%20St%2C%20Kigali!5e0!3m2!1sen!2srw!4v1756232157477!5m2!1sen!2srw"
+                                width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="spa-footer">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <!-- Brand -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Gentle Hands Spa</h5>
+                    <p class="small mb-4" style="color: rgba(255,255,255,0.8);">
+                        Your sanctuary of peace and wellness, dedicated to nurturing your mind,
+                        body, and spirit through holistic treatments and natural luxury.
+                    </p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/gentlehandssparw/" class="social-icon">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2">
+                    <h6 class="fw-semibold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Home</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Services</a></li>
+                        <li class="mb-2"><a href="#about" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">About</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Contact</a></li>
+
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-md-3">
+                    <h6 class="fw-semibold mb-3">Popular Services</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Deep Tissue Massage Therapy</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Relax Swiss Massage</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Swedish Massage</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Reflexology</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Back Pain Treatment</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none"
+                                style="color: rgba(255,255,255,0.8);">Body Scrub</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-4">
+                    <h6 class="fw-semibold mb-3">Contact</h6>
+                    <div class="mb-3">
+                        <div class="d-flex align-items-start mb-2">
+                            <i data-lucide="map-pin" class="me-2 mt-1" style="width: 16px; height: 16px;"></i>
+                            <span class="small" style="color: rgba(255,255,255,0.8);">
+                                Kicukiro Kumuhanda KK 338 St 7<br>
+                                "Iruhande rwa NPD Cotarako"
+                            </span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i data-lucide="phone" class="me-2" style="width: 16px; height: 16px;"></i>
+                            <span class="small" style="color: rgba(255,255,255,0.8);">(250) 780 041 003| (250) 798 651
+                                512</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i data-lucide="mail" class="me-2" style="width: 16px; height: 16px;"></i>
+                            <span class="small" style="color: rgba(255,255,255,0.8);">gentlehandssparw@gmail.com</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h6 class="fw-medium mb-2">Hours</h6>
+                        <div class="small" style="color: rgba(255,255,255,0.8);">
+                            <div>Mon-Fri: 8AM-10PM</div>
+                            <div>Sat-Sun: 9AM-10PM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-top border-secondary pt-4">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="small mb-md-0" style="color: rgba(255,255,255,0.6);">
+                            © <span id="currentYear"></span> Gentle Hands Spa. All rights reserved.
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="d-flex align-items-center justify-content-md-end small"
+                            style="color: rgba(255,255,255,0.6);">
+                            <span>Made with</span>
+                            <i data-lucide="heart" class="mx-1"
+                                style="color: var(--spa-gold); width: 16px; height: 16px;"></i>
+                            <span>by <a href="https://wa.me/250795586806" target="_blank"
+                                    style="color: inherit; text-decoration: none; cursor: default;">The Eagle</a></span>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function () {
+            const header = document.querySelector('.spa-header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+
+
+
+        // Add animation delays to service cards
+        document.querySelectorAll('.service-card').forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+
+        // Add hover effects to buttons
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-2px)';
+            });
+
+            btn.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+
+</html>
